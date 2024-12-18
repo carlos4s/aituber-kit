@@ -12,7 +12,7 @@ export default async function handler(
 ) {
   const { text, speaker, speed, pitch, intonation, serverUrl } = req.body
   const apiUrl =
-    serverUrl || process.env.VOICEVOX_API_URL || 'http://localhost:50021'
+    serverUrl || process.env.VOICEVOX_SERVER_URL || 'http://localhost:50021'
 
   try {
     // 1. Audio Query の生成
