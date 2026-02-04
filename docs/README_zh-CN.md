@@ -39,8 +39,9 @@
 <h3 align="center">
    <a href="../README.md">日本語</a>｜
    <a href="./README_en.md">English</a>｜
+   <a href="./README_zh-TW.md">繁體中文</a>｜
    <a href="./README_ko.md">한국어</a>｜
-   <a href="./docs/README_pl.md">Polski</a>
+   <a href="./README_pl.md">Polski</a>
 </h3>
 
 ## 概述
@@ -329,8 +330,8 @@ cp .env.example .env
 
 ### 其他
 
-- [标志使用条款](./logo_licence_zh.md)
-- [VRM和Live2D模型使用条款](./character_model_licence_zh.md)
+- [标志使用条款](./logo_licence_zh-CN.md)
+- [VRM和Live2D模型使用条款](./character_model_licence_zh-CN.md)
 
 ## 优先实施
 
